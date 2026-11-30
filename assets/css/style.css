@@ -1,4 +1,4 @@
-/* brain-dev — minimalistische stijl. Geen build-stap, geen externe fonts of libraries. */
+/* brain-dev - minimalistische stijl. Geen build-stap, geen externe fonts of libraries. */
 
 /* Geen webfonts: systeemfonts. Inter en JetBrains Mono zijn eruit gehaald omdat
    twee woff2-bestanden 88 kB van de 107 kB van een koude paginalading waren.
@@ -24,7 +24,7 @@
 
   /* Sub-tag (het project waar een stuk bij hoort) in oranje: de tweede
      functionele kleur, zodat hij niet met het type of met een tag te verwarren
-     is. Contrast op deze achtergrond 4,9:1 — gelijk aan --accent-strong. */
+     is. Contrast op deze achtergrond 4,9:1, gelijk aan --accent-strong. */
   --subtag: #b3521c;
 
   --code-bg: #f3f3f3;
