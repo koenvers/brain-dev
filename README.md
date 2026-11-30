@@ -14,7 +14,7 @@ brain-dev/
 ├── sitemap.xml             gegenereerd door tools/build-meta.js
 ├── feed.xml                RSS 2.0, gegenereerd door tools/build-meta.js
 ├── content/
-│   └── index.js            ZOEKINDEX — enige bron van waarheid voor overzicht én feed
+│   └── index.js            ZOEKINDEX: enige bron van waarheid voor overzicht én feed
 ├── assets/
 │   ├── css/style.css       stijl, licht/donker via prefers-color-scheme, systeemfonts
 │   ├── img/                logo-mark.svg (header), favicon.svg/.png, og.png (1200x630)
@@ -49,11 +49,11 @@ brain-dev/
    python -c "import re; h=open('posts/<naam>.html',encoding='utf-8').read(); a=set(re.findall(r'href=\"#([^\"]+)\"',h)); i=set(re.findall(r'id=\"([^\"]+)\"',h)); print('dode ankers:', sorted(a-i) or 'geen')"
    ```
 
-   Nieuwe CSS hoort in `assets/css/style.css`, in een eigen sectie achteraan —
+   Nieuwe CSS hoort in `assets/css/style.css`, in een eigen sectie achteraan,
    niet in een `<style>`-blok in de pagina.
 
 2. **Indexregel toevoegen** in `content/index.js`, bovenaan de lijst (volgorde
-   maakt niet uit — het overzicht sorteert op datum, nieuw eerst):
+   maakt niet uit: het overzicht sorteert op datum, nieuw eerst):
 
    ```js
    {
@@ -61,7 +61,7 @@ brain-dev/
      title: 'Titel van het stuk',
      url: 'posts/mijn-stuk.html',          // relatief ten opzichte van index.html; een
                                            // softwarepagina staat in software/
-     summary: 'Eén samenvatting van 1-2 zinnen — wordt getoond en geïndexeerd.',
+     summary: 'Eén samenvatting van 1-2 zinnen, wordt getoond en geïndexeerd.',
      date: '2026-10-09',                   // YYYY-MM-DD
      minutes: 7,                           // leestijd in minuten
      tags: ['ai', 'tooling'],              // klein, aaneengesloten, herbruikbaar
@@ -80,11 +80,11 @@ brain-dev/
    stuk bij hoort (`fundingradar`) of de status ervan (`under construction`).
    Kleine letters, spaties en koppelstreepjes mogen, hoogstens 24 tekens; het
    label staat in oranje tussen blokhaken, in het overzicht en op de
-   artikelpagina. De haken komen uit de CSS, niet uit de waarde. Eén per item —
+   artikelpagina. De haken komen uit de CSS, niet uit de waarde. Eén per item:
    is een tweede nodig, dan is dat een teken dat het een tag had moeten zijn.
 
    Een item met een ongeldige regel (verkeerd type, ontbrekende titel/url,
-   datum niet `YYYY-MM-DD`) wordt door de code overgeslagen — de site blijft
+   datum niet `YYYY-MM-DD`) wordt door de code overgeslagen, de site blijft
    werken, het item verschijnt niet.
 
 De index is meteen de zoekindex: er is niets te genereren of bij te werken.
@@ -98,8 +98,8 @@ Velden die je zoekt: titel, samenvatting, subtag, tags (en het type:
 
 ## Vindbaarheid
 
-- `robots.txt` — staat toe te crawlen en verwijst naar de sitemap.
-- `sitemap.xml` + `feed.xml` — uit de generator (zie stap 3); elke pagina heeft
+- `robots.txt`: staat toe te crawlen en verwijst naar de sitemap.
+- `sitemap.xml` + `feed.xml`: uit de generator (zie stap 3); elke pagina heeft
   een `<link rel="alternate" type="application/rss+xml">`.
 - Canonical + Open Graph/Twitter-meta bovenin elke HTML-pagina (afgeleid van
   `<title>` en `meta description`; pas je die aan, pas dan ook `og:title` /
@@ -109,10 +109,10 @@ Velden die je zoekt: titel, samenvatting, subtag, tags (en het type:
   `favicon.png` als fallback; `logo-mark.svg` is uitsluitend het merkteken in de
   header (en de bron voor de OG-kaart).
 - Herkomst merkteken: `logo-mark.svg` is een **vectorreconstructie** van het
-  aangeleverde logo — het bronbestand ontbrak op schijf (plakken in de chat levert
+  aangeleverde logo, want het bronbestand ontbrak op schijf (plakken in de chat levert
   geen bestand op). Lever je het origineel aan, vervang dan dat ene bestand;
   markup, CSS en tests blijven gelijk.
-- `404.html` — eigen 404 met terugweg naar het overzicht. Gebruikt **absolute**
+- `404.html`: eigen 404 met terugweg naar het overzicht. Gebruikt **absolute**
   paden (`/`, `/assets/…`, `/feed.xml`), want GitHub Pages serveert het vanaf elke
   diepe URL. Vermijdt dus per ongeluk relatieve links op die pagina. Op een
   project-site zonder custom domain hoort daar het subpad in (`/<repo>/…`); met
@@ -122,7 +122,7 @@ Velden die je zoekt: titel, samenvatting, subtag, tags (en het type:
 ## Meten (actief)
 
 `assets/js/analytics.js` laadt het GoatCounter-script op elke pagina zodra
-`ACCOUNT` gevuld is — nu `koenverschuren` →
+`ACCOUNT` gevuld is, nu `koenverschuren` →
 `https://koenverschuren.goatcounter.com/count`. Geen cookies, geen
 persoonsgegevens, alleen paginaweergaven; `localhost` en `file://` tellen niet
 mee (geen vervuiling van de cijfers door previews).
@@ -131,7 +131,7 @@ mee (geen vervuiling van de cijfers door previews).
 - Uitzetten: `var ACCOUNT = '';` in `assets/js/analytics.js` → er wordt niets
   geladen (de tests eisen een geldige code zodra dit aan staat).
 - Account ooit opnieuw aanmaken: alleen **handmatig** op
-  <https://www.goatcounter.com/signup> — de voorwaarden verbieden registratie
+  <https://www.goatcounter.com/signup>: de voorwaarden verbieden registratie
   via automatisering.
 
 ## Zoeken en filteren
@@ -178,7 +178,7 @@ stuurt het door naar het custom domain (gemeten: na het zetten van het domein
 duurt dat tot de cache-TTL van 10 minuten verstreken is; dieper gelegen paden
 gaan mee). Apex is de canonical host; `www` verwijst daar automatisch naartoe.
 DNS staat bij Strato (`docks18.rzone.de`): `A`/`AAAA` op `@` naar de GitHub
-Pages-IP's, `www` als CNAME naar `koenvers.github.io` (niet naar de apex — dat
+Pages-IP's, `www` als CNAME naar `koenvers.github.io` (niet naar de apex, want dat
 breekt Enforce HTTPS). Een eigen doorverwijzing op de apex moet uit staan, anders
 lus je tussen Strato en Pages. Het paneel van Strato neemt één A- en één
 AAAA-record aan; dat is genoeg, want elk van de vier GitHub-IP's serveert de site
