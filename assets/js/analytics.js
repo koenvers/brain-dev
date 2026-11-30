@@ -1,4 +1,4 @@
-/* brain-dev — meting via GoatCounter (cookieloos, geen cookies, geen persoonsgegevens).
+/* brain-dev - meting via GoatCounter (cookieloos, geen cookies, geen persoonsgegevens).
    Uitzetten: ACCOUNT leeg maken → er wordt niets geladen.
    Actief account: koenverschuren → https://koenverschuren.goatcounter.com/count
    Localhost- en file://-previews tellen nooit mee. */

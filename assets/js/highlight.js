@@ -1,4 +1,4 @@
-/* brain-dev — mini syntax-highlighter voor codeblokken.
+/* brain-dev - mini syntax-highlighter voor codeblokken.
    Commentaar, strings, getallen en sleutelwoorden. Geen dependencies.
    Tokeniseert rijke tekst, escapt elk stuk afzonderlijk: geen HTML-injectie.
    Beperking (bewust): geen contextgevoelige verwerking, geen nested templates. */
@@ -110,7 +110,7 @@
   }
   if (typeof document !== 'undefined') {
     if (document.readyState === 'loading') {
-      /* let op: de listener krijgt het Event mee — niet als root doorgeven */
+      /* let op: de listener krijgt het Event mee, niet als root doorgeven */
       document.addEventListener('DOMContentLoaded', function () { highlightAll(); });
     } else {
       highlightAll();

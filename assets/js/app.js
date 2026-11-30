@@ -1,4 +1,4 @@
-/* brain-dev — overzicht, zoeken en filteren (client-side, dependency-vrij).
+/* brain-dev - overzicht, zoeken en filteren (client-side, dependency-vrij).
    Zoekindex: window.BRAINDEV_INDEX (content/index.js), geladen vóór dit script.
    Pure functies zijn via module.exports testbaar met node. */
 (function () {

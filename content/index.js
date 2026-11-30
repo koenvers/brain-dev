@@ -1,4 +1,4 @@
-/* brain-dev — zoekindex en enige bron van waarheid voor het overzicht.
+/* brain-dev - zoekindex en enige bron van waarheid voor het overzicht.
    Elk nieuw artikel/blog krijgt hier één regel; het overzicht rendert hieruit.
    Velden: type ('knowledge' | 'whitepaper' | 'blog' | 'software'), title, url, summary, date (YYYY-MM-DD),
            minutes (leestijd), tags (array), subtag (optioneel: kort label naast het type,

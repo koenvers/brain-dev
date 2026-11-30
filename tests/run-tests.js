@@ -1,4 +1,4 @@
-/* Tests voor brain-dev — geen dependencies, draait met: node tests/run-tests.js */
+/* Tests voor brain-dev - geen dependencies, draait met: node tests/run-tests.js */
 'use strict';
 
 const assert = require('node:assert');
@@ -109,7 +109,7 @@ console.log('filteren en zoeken');
 const items = app.loadIndex(RAW);
 
 /* Fixture voor de logica-tests: bewust onafhankelijk van de artikelen die live staan.
-   Zo breekt de suite niet als er een artikel bijkomt of verdwijnt — die twee soorten
+   Zo breekt de suite niet als er een artikel bijkomt of verdwijnt, die twee soorten
    tests horen niet door elkaar te lopen. */
 const FIXTURE = [
   {
@@ -417,7 +417,7 @@ test('feed.xml: geldige structuur, alle items, niets rauw', () => {
   });
   const rauw = feed.replace(/&(amp|lt|gt|quot|apos|#\d+);/g, '');
   assert.ok(!rauw.includes('&'), 'rauw & in feed');
-  assert.ok(!feed.includes('<![CDATA['), 'geen CDATA — alles geëscape');
+  assert.ok(!feed.includes('<![CDATA['), 'geen CDATA, alles geëscape');
 });
 test('generator is idempotent: hervatten levert identieke bestanden', () => {
   const { execFileSync } = require('child_process');

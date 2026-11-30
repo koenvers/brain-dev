@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-/* brain-dev — genereert sitemap.xml en feed.xml uit content/index.js.
+/* brain-dev - genereert sitemap.xml en feed.xml uit content/index.js.
    Geen dependencies. Draai na elke indexwijziging:  node tools/build-meta.js
    Tests controleren dat de bestanden exact overeenkomen met deze uitvoer. */
 'use strict';
@@ -9,7 +9,7 @@ const path = require('path');
 
 const root = path.join(__dirname, '..');
 const BASE = 'https://brain-dev.nl';
-const SITE_TITLE = 'brain-dev — knowledge base and blog';
+const SITE_TITLE = 'brain-dev | knowledge base and blog';
 const SITE_DESC = 'Research notes on AI and data science in agri-food and the living environment.';
 const STATIC = ['index.html'];
 
@@ -79,7 +79,7 @@ ${itemsXml}
 function main() {
   const items = loadItems();
   if (items.length === 0) {
-    console.error('geen geldige items in content/index.js — niets gegenereerd');
+    console.error('geen geldige items in content/index.js - niets gegenereerd');
     process.exit(1);
   }
   const lastmodStatisch = STATIC.map((f) => fs.statSync(path.join(root, f)).mtime)

@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>NDVItoTaskmap: taakkaarten uit drone-NDVI — brain-dev</title>
+  <title>NDVItoTaskmap: taakkaarten uit drone-NDVI | brain-dev</title>
   <meta name="description" content="Open-source browsertool die van drone-NDVI (GeoTIFF) een variabele-dosering taakkaart maakt: automatische banddetectie, BRP-percelen via PDOK en export naar Shapefile, ISOXML, GeoJSON en CSV. Gepubliceerd in de Research Software Directory met DOI.">
   <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="../assets/img/favicon.png" type="image/png" sizes="64x64">
@@ -11,7 +11,7 @@
   <link rel="canonical" href="https://brain-dev.nl/software/ndvi-taakkaart-generator.html">
   <meta property="og:site_name" content="brain-dev">
   <meta property="og:type" content="article">
-  <meta property="og:title" content="NDVItoTaskmap: taakkaarten uit drone-NDVI — brain-dev">
+  <meta property="og:title" content="NDVItoTaskmap: taakkaarten uit drone-NDVI | brain-dev">
   <meta property="og:description" content="Open-source browsertool die van drone-NDVI (GeoTIFF) een variabele-dosering taakkaart maakt: automatische banddetectie, BRP-percelen via PDOK en export naar Shapefile, ISOXML, GeoJSON en CSV. Gepubliceerd in de Research Software Directory met DOI.">
   <meta property="og:url" content="https://brain-dev.nl/software/ndvi-taakkaart-generator.html">
   <meta property="article:published_time" content="2026-10-13T00:00:00+02:00">
@@ -19,9 +19,9 @@
   <meta property="og:image" content="https://brain-dev.nl/assets/img/og.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="brain-dev — kennisbank en blog over AI, data science en tooling">
+  <meta property="og:image:alt" content="brain-dev | kennisbank en blog over AI, data science en tooling">
   <meta name="twitter:image" content="https://brain-dev.nl/assets/img/og.png">
-  <link rel="alternate" type="application/rss+xml" title="brain-dev — feed" href="../feed.xml">
+  <link rel="alternate" type="application/rss+xml" title="brain-dev | feed" href="../feed.xml">
 </head>
 <body>
   <header class="site-header">
@@ -89,18 +89,18 @@
        dan de klassen, dan de kaart, dan het bestand.</p>
 
     <ol>
-      <li><strong>Laden</strong> — een multispectrale <code>.tif</code> slepen of kiezen.</li>
-      <li><strong>Index en banden</strong> — een vegetatie-index kiezen, de resolutie instellen en
+      <li><strong>Laden</strong>. Een multispectrale <code>.tif</code> slepen of kiezen.</li>
+      <li><strong>Index en banden</strong>. Een vegetatie-index kiezen, de resolutie instellen en
           berekenen. De banden (Red, Green, NIR, RedEdge) worden herkend uit de
           golflengte-metadata of uit de ODM-conventie; handmatig overschrijven kan.</li>
-      <li><strong>Percelen</strong> — inzoomen tot niveau 14 of dieper, waarna de BRP-percelen
+      <li><strong>Percelen</strong>. Inzoomen tot niveau 14 of dieper, waarna de BRP-percelen
           automatisch laden. Een perceel aanklikken knipt de overlay en het histogram bij naar dat
           perceel.</li>
-      <li><strong>Analyse</strong> — de klassegrenzen kiezen; de kaart wordt direct opnieuw
+      <li><strong>Analyse</strong>. De klassegrenzen kiezen; de kaart wordt direct opnieuw
           ingekleurd.</li>
-      <li><strong>Kaart</strong> — celgrootte, eenheid, rijrichting en doseringsklassen instellen,
+      <li><strong>Kaart</strong>. Celgrootte, eenheid, rijrichting en doseringsklassen instellen,
           met een live voorbeeld van de taakkaart.</li>
-      <li><strong>Export</strong> — het taakbestand downloaden. Tussen de stappen door beweeg je met
+      <li><strong>Export</strong>. Het taakbestand downloaden. Tussen de stappen door beweeg je met
           de knoppen onderaan, of met de pijltjestoetsen en PageUp/PageDown.</li>
     </ol>
 
@@ -155,7 +155,7 @@
         <tr>
           <td>ISOXML TaskData</td>
           <td><code>naam_TASKDATA.zip</code></td>
-          <td>ISOBUS-taskcontrollers — John Deere, Fendt, Claas, AGCO, CNH, Topcon, Trimble</td>
+          <td>ISOBUS-taskcontrollers: John Deere, Fendt, Claas, AGCO, CNH, Topcon, Trimble</td>
         </tr>
         <tr>
           <td>Shapefile</td>
@@ -178,7 +178,7 @@
     <p>De ISOXML-export volgt ISO 11783-10: een <code>TASKDATA.XML</code> met een binair
        <code>GRD</code>-grid erbij. Daarnaast kun je tussen de stappen door de berekende
        NDVI van de geselecteerde percelen als float32 GeoTIFF opslaan, met coördinatenstelsel,
-       GeoKeys en <code>GDAL_NODATA=nan</code> — de GeoTIFF wordt binair opgebouwd met
+       GeoKeys en <code>GDAL_NODATA=nan</code>. De GeoTIFF wordt binair opgebouwd met
        <code>DataView</code>, zonder hulpbibliotheek.</p>
 
     <h2 id="draaien">4. Draaien: online of lokaal</h2>
@@ -228,9 +228,9 @@ python -m http.server 8080   # of: npx serve .</code></pre>
        <abbr title="Digital Object Identifier">DOI</abbr>'s:</p>
 
     <ul>
-      <li><strong>10.5281/zenodo.23235413</strong> — de versie-DOI van v1.0.0. Gebruik deze als je
+      <li><strong>10.5281/zenodo.23235413</strong>: de versie-DOI van v1.0.0. Gebruik deze als je
           verwijst naar wat er in deze release zit.</li>
-      <li><strong>10.5281/zenodo.23235412</strong> — de concept-DOI voor alle versies samen; die
+      <li><strong>10.5281/zenodo.23235412</strong>: de concept-DOI voor alle versies samen; die
           blijft gelijk en wijst naar de nieuwste release.</li>
     </ul>
 
@@ -295,20 +295,20 @@ python -m http.server 8080   # of: npx serve .</code></pre>
       <li>NDVItoTaskmap. (2026). <em>Research Software Directory</em> [Omschrijving, licentie,
           trefwoorden, koppeling naar de broncode]. Geraadpleegd op 13 oktober 2026, van
           <a href="https://research-software-directory.org/software/ndvitotaskmap">https://research-software-directory.org/software/ndvitotaskmap</a></li>
-      <li>Verschuren, K. (2026). <em>NDVItoTaskmap: v1.0.0 — Initial public release</em> [Software,
+      <li>Verschuren, K. (2026). <em>NDVItoTaskmap: v1.0.0</em> [Software,
           versie-DOI]. Zenodo.
           <a href="https://doi.org/10.5281/zenodo.23235413">https://doi.org/10.5281/zenodo.23235413</a></li>
       <li>Verschuren, K. (2026). <em>NDVItoTaskmap</em> [Concept-DOI, alle versies]. Zenodo.
           <a href="https://doi.org/10.5281/zenodo.23235412">https://doi.org/10.5281/zenodo.23235412</a></li>
       <li>PDOK. (z.d.). <em>BRP Gewaspercelen WFS (GetCapabilities)</em>. Geraadpleegd op 13 oktober 2026, van
           <a href="https://service.pdok.nl/rvo/gewaspercelen/wfs/v1_0?request=GetCapabilities&amp;service=WFS">https://service.pdok.nl/rvo/gewaspercelen/wfs/v1_0</a></li>
-      <li>Leaflet. (z.d.). <em>Leaflet — een JavaScript-bibliotheek voor interactieve kaarten</em>.
+      <li>Leaflet. (z.d.). <em>Leaflet, een JavaScript-bibliotheek voor interactieve kaarten</em>.
           <a href="https://leafletjs.com/">https://leafletjs.com/</a></li>
-      <li>GeoTIFF.js. (z.d.). <em>GeoTIFF.js — TIFF-parsing in de browser</em>.
+      <li>GeoTIFF.js. (z.d.). <em>GeoTIFF.js, TIFF-parsing in de browser</em>.
           <a href="https://geotiffjs.github.io/">https://geotiffjs.github.io/</a></li>
-      <li>proj4js. (z.d.). <em>proj4js — coördinatentransformaties</em>.
+      <li>proj4js. (z.d.). <em>proj4js, coördinatentransformaties</em>.
           <a href="https://github.com/proj4js/proj4js">https://github.com/proj4js/proj4js</a></li>
-      <li>Turf.js. (z.d.). <em>Turf.js — ruimtelijke analyse in JavaScript</em>.
+      <li>Turf.js. (z.d.). <em>Turf.js, ruimtelijke analyse in JavaScript</em>.
           <a href="https://turfjs.org/">https://turfjs.org/</a></li>
     </ul>
 
