@@ -54,12 +54,12 @@
       </span>
     </div>
 
-    <p>Deze handleiding maakt je onderzoekssoftware citeerbaar, archiveert hem en
-       presenteert hem aan de buitenwereld. Ik schrijf hem voor onderzoekers en
-       ontwikkelaars bij HAS green academy die zelf software bouwen; technische
-       voorkennis heb je niet nodig en je installeert niets. Je hebt een GitHub-account
-       nodig en schrijfrechten op de repository met je software: de rechten op GitHub,
-       niet op je eigen computer.</p>
+    <p>Deze handleiding laat zien hoe je je onderzoekssoftware citeerbaar maakt,
+       archiveert en presenteert aan de buitenwereld. Ik schrijf hem voor onderzoekers en
+       ontwikkelaars bij HAS green academy die zelf software bouwen. Technische
+       voorkennis heb je niet nodig en je installeert niets. Je hebt wel een
+       GitHub-account nodig en schrijfrechten op de repository met je software: de
+       rechten op GitHub, niet op je eigen computer.</p>
 
     <p>Binnen praktijkgericht onderzoek blijft ontwikkelde software vaak steken in een
        afgeschermde of ongedocumenteerde repository. Daardoor gaan methoden verloren
@@ -71,27 +71,28 @@
        <abbr title="FAIR Principles for Research Software">FAIR4RS</abbr>), maak je van
        een verzameling codebestanden een volwaardige wetenschappelijke output.</p>
 
-    <p>De route is: je repository op GitHub, een gearchiveerde versie met
-       <abbr title="Digital Object Identifier">DOI</abbr> in Zenodo, een pagina in de
+    <p>De route loopt van je repository op GitHub naar een gearchiveerde versie met
+       <abbr title="Digital Object Identifier">DOI</abbr> in Zenodo en een pagina in de
        Directory. Drie begrippen daarbij:</p>
 
     <ul>
       <li><strong>Zenodo</strong> is het archief: een algemene opslagplaats voor
           onderzoeksoutput, beheerd door
-          <a href="https://about.zenodo.org/">CERN</a>, waar je software gratis vastlegt.
-          Elke release krijgt er een <abbr title="Digital Object Identifier">DOI</abbr>.</li>
+          <a href="https://about.zenodo.org/">CERN</a>, waar je je software gratis
+          vastlegt. Elke release krijgt er een
+          <abbr title="Digital Object Identifier">DOI</abbr>.</li>
       <li><strong>De Research Software Directory (in deze handleiding: de Directory)</strong>
           is het platform van het
           <a href="https://www.esciencecenter.nl/">Netherlands eScience Center</a> dat je
-          software in context toont: wie eraan meewerkte (met
+          software in context toont: wie eraan meewerkten (met
           <abbr title="Open Researcher and Contributor ID">ORCID</abbr>), welke organisatie
           en welk project erachter zitten, welke publicaties erbij horen en hoe actief de
           ontwikkeling is. De gegevens komen uit GitHub, GitLab en Zenodo.</li>
       <li><strong>Een Digital Object Identifier (<abbr title="Digital Object Identifier">DOI</abbr>)</strong>
-          is een wereldwijd unieke, blijvende verwijzing naar precies die versie van je
-          software, ook als het webadres van de repository verandert. Zo neem je de
-          software op in de literatuurlijst van een paper of rapport, net als een
-          artikel. <a href="https://datacite.org/">DataCite</a> registreert hem.</li>
+          is een unieke, blijvende verwijzing naar precies die versie van je software, ook
+          als het webadres van de repository verandert. Zo neem je de software op in de
+          literatuurlijst van een paper of rapport, net als een artikel.
+          <a href="https://datacite.org/">DataCite</a> registreert hem.</li>
     </ul>
 
     <nav class="article-toc" id="inhoud" aria-label="Inhoud">
@@ -118,51 +119,52 @@
 
     <ul>
       <li><strong>Verplicht:</strong> een publieke GitHub-repository, een
-          Zenodo-account gekoppeld aan GitHub, de repository aanzetten in Zenodo, en
-          één gepubliceerde release. Voor de Directory: een naam voor de software.</li>
+          Zenodo-account dat aan je GitHub-account hangt, de repository in Zenodo
+          aanzetten en één gepubliceerde release. Voor de Directory: een naam voor de
+          software.</li>
       <li><strong>Aanbevolen:</strong> een licentiebestand, een korte Engelse
-          omschrijving, de Concept DOI op de softwarepagina, en jezelf als contributor
+          omschrijving, de Concept DOI op de softwarepagina en jezelf als contributor
           (dat koppelt de software aan jou).</li>
       <li><strong>Optioneel, mag je overslaan:</strong> <code>CITATION.cff</code>, je
           ORCID koppelen aan GitHub, logo, keywords, badges, mentions, testimonials en
           de overige onderdelen van de Directory. Die voeg je later toe.</li>
     </ul>
 
-    <p><strong>Verplicht — GitHub.</strong> Gebruik je reguliere GitHub-account.
+    <p><strong>Verplicht — GitHub.</strong> Gebruik je gewone GitHub-account.
        Staat de repository onder een organisatie zoals <code>HASUniversity</code>, dan
        heb je schrijfrechten nodig om erin te werken en beheerdersrechten (admin) om hem
-       in Zenodo aan te zetten; vraag die aan bij de eigenaar van de organisatie. Is je
-       repository een fork, dan archiveert Zenodo de fork en niet het origineel:
+       in Zenodo aan te zetten; vraag die rechten aan bij de eigenaar van de organisatie.
+       Is je repository een fork, dan archiveert Zenodo de fork en niet het origineel:
        controleer of het origineel al een <abbr title="Digital Object Identifier">DOI</abbr>
        heeft.</p>
 
     <p><strong>Verplicht — Zenodo.</strong> Ga naar
        <a href="https://zenodo.org/">zenodo.org</a> en kies <strong>Sign up</strong> of
        <strong>Log in</strong>, met de knop <strong>Log in with GitHub</strong>.
-       Daarmee koppel je je GitHub-account in één stap aan Zenodo; een
-       <abbr title="Open Researcher and Contributor ID">ORCID</abbr> is hier niet voor
+       Daarmee koppel je je GitHub-account in één stap aan Zenodo. Een
+       <abbr title="Open Researcher and Contributor ID">ORCID</abbr> heb je hier niet
        nodig.</p>
 
     <p><strong>Optioneel (aanbevolen) — <abbr title="Open Researcher and Contributor ID">ORCID</abbr>.</strong>
-       Een ORCID geeft je software een ondubbelzinnige auteurskoppeling. Vraag er een aan
-       op <a href="https://orcid.org/">orcid.org</a> en zet je profiel op 'Everyone'
-       (openbaar), zodat platformen de metadata kunnen uitlezen. Neem het ID exact
-       over zoals ORCID het toont: 16 tekens, waarbij het laatste teken een
+       Met een ORCID is je software ondubbelzinnig aan jou als auteur gekoppeld. Vraag er
+       een aan op <a href="https://orcid.org/">orcid.org</a> en zet je profiel op
+       'Everyone' (openbaar), zodat platformen de metadata kunnen uitlezen. Neem het ID
+       exact over zoals ORCID het toont: 16 tekens, waarbij het laatste teken een
        controleteken is dat ook een hoofdletter X kan zijn. Je hoeft je ORCID
-       <strong>niet</strong> aan GitHub te koppelen; je vult hem later in bij Zenodo
-       (per upload) en in de Directory.</p>
+       <strong>niet</strong> aan GitHub te koppelen. Je vult hem later in bij Zenodo (per
+       upload) en in de Directory.</p>
 
     <p><strong>Nodig voor de Directory — <a href="https://www.surfconext.nl/">SURFconext</a>.</strong>
        Inloggen gaat met je instellingsaccount via SURFconext. HAS green academy staat op
        de <a href="https://support.surfconext.nl/stats/idplist.html">SURFconext-lijst</a>
-       (<abbr title="Hoger beroepsonderwijs">HBO</abbr>). De dienst Research Software
-       Directory moet daarnaast per instelling zijn aangezet; of dat voor HAS green
-       academy zo is, zie je in het
+       (<abbr title="Hoger beroepsonderwijs">HBO</abbr>). Daarnaast moet je instelling de
+       dienst Research Software Directory hebben aangezet. Of dat voor HAS green academy
+       zo is, zie je in het
        <a href="https://dashboard.surfconext.nl/apps/9514/oidc10_rp/about">SURFconext-dashboard
-       van de Directory</a>. Staat de dienst niet aan, dan zet je SURFconext-beheerder hem
-       aan, of je vraagt bij de beheerders van de Directory
+       van de Directory</a>. Staat de dienst niet aan, dan kan je SURFconext-beheerder
+       hem aanzetten. Je kunt ook bij de beheerders van de Directory
        (<a href="mailto:rsd@esciencecenter.nl">rsd@esciencecenter.nl</a>) een account op
-       basis van je ORCID: inloggen met
+       basis van je ORCID aanvragen; inloggen met
        <abbr title="Open Researcher and Contributor ID">ORCID</abbr> kan alleen op
        uitnodiging.</p>
 
@@ -176,13 +178,13 @@
           heeft.</li>
       <li><a href="https://www.nature.com/articles/s41597-022-01710-x">Introducing the FAIR
           Principles for research software (FAIR4RS)</a> — het artikel waar de
-          FAIR4RS-principes uit komen.</li>
+          FAIR4RS-principes vandaan komen.</li>
     </ul>
 
     <h2 id="repository">2. De repository klaarzetten</h2>
 
-    <p>Git houdt versies van je bestanden bij; GitHub is de website waar je repository
-       staat. Voor deze handleiding heb je alleen de website nodig, Git hoef je niet te
+    <p>Git houdt versies van je bestanden bij. GitHub is de website waar je repository
+       staat. Voor deze handleiding heb je alleen de website nodig. Git hoef je niet te
        installeren.</p>
 
     <p><strong>Stap 1 (verplicht) — maak de repository publiek.</strong> Zenodo
@@ -199,31 +201,32 @@
        Apache-2.0 komen het meest voor; achtergrond op
        <a href="https://choosealicense.com/">choosealicense.com</a>), klik op
        <strong>Review and submit</strong> en daarna op <strong>Commit changes</strong>.
-       Vervang de copyrighthouder "Contributors" door je eigen naam of HAS green academy.
-       GitHub toont de licentie bovenaan je repositorypagina en Zenodo neemt hem over in
-       de record; de volledige lijst met licentiecodes staat in de
+       GitHub zet bij de copyrighthouder standaard "Contributors"; vervang dat door je
+       eigen naam of HAS green academy. GitHub toont de licentie bovenaan je
+       repositorypagina en Zenodo neemt hem over in de record. De volledige lijst met
+       licentiecodes staat in de
        <a href="https://spdx.org/licenses/"><abbr title="Software Package Data Exchange">SPDX</abbr>-licentielijst</a>.
        De <a href="https://docs.github.com/en/communities/setting-up-your-project-for-healthy-contributions/adding-a-license-to-a-repository">GitHub-documentatie
        over licenties</a> loopt dezelfde stappen langs.</p>
 
     <p><strong>Stap 3 (optioneel) — <code>CITATION.cff</code>.</strong> Dit mag je
        overslaan: Zenodo werkt ook zonder. Het bestand moet precies
-       <code>CITATION.cff</code> heten en in de root staan, naast <code>LICENSE</code>;
+       <code>CITATION.cff</code> heten en in de root staan, naast <code>LICENSE</code>.
        GitHub herkent die naam en toont dan een
        <a href="https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-citation-files">"Cite
-       this repository"-knop</a>. Zenodo leest het bij de release en neemt de makers
-       (inclusief ORCID), de titel en de keywords eruit over in plaats van je
-       GitHub-login en een automatisch gegenereerde titel. Staat er ook een
+       this repository"-knop</a>. Zenodo leest het bestand bij de release en neemt daar de
+       makers (met ORCID), de titel en de keywords uit over. Zonder dat bestand komt je
+       GitHub-login als maker in de record en verzint Zenodo de titel. Staat er ook een
        <code>.zenodo.json</code> in de repository, dan gebruikt Zenodo alleen dat
        bestand.</p>
 
     <p>Bij <code>license</code> gebruik je de SPDX-naam (<code>MIT</code>,
-       <code>Apache-2.0</code>); Zenodo neemt die over in de record. Laat geen verzonnen
-       ORCID staan: met <code>0000-0000-0000-0000</code> is het bestand ongeldig en
-       negeert Zenodo het volledig. Voeg je het bestand pas ná de release toe, dan staat
-       die release al met je GitHub-login als maker in Zenodo; dat repareer je zonder
-       nieuwe versie, want de metadata van een gepubliceerde record mag je bewerken.
-       Opstellen en valideren:
+       <code>Apache-2.0</code>). Zenodo neemt die over in de record. Zet er geen verzonnen
+       ORCID in: met <code>0000-0000-0000-0000</code> is het bestand ongeldig en negeert
+       Zenodo het volledig. Voeg je het bestand pas ná de release toe, dan staat die
+       release al met je GitHub-login als maker in Zenodo. Dat is te repareren zonder
+       nieuwe versie, want de metadata van een gepubliceerde record mag je bewerken. Hulp
+       bij het opstellen en valideren vind je in de
        <a href="https://citation-file-format.github.io/">Citation File Format
        documentatie</a>.</p>
 
@@ -239,7 +242,7 @@
       <li>Klik rechtsboven op je <strong>profielmenu</strong> en kies
           <strong>GitHub</strong>. Je krijgt de lijst met repository's van je
           account.</li>
-      <li>Klik op <strong>Sync now</strong> als je repository er nog niet bij staat;
+      <li>Klik op <strong>Sync now</strong> als je repository er nog niet bij staat.
           Zenodo haalt de lijst dan opnieuw op.</li>
       <li>Zoek je repository in de lijst en zet de <strong>schakelaar</strong> erachter
           op <strong>ON</strong>.</li>
@@ -256,8 +259,8 @@
        <a href="https://support.zenodo.org/help/en-gb/24-github-integration/51-why-does-my-github-organisations-repositories-not-show-up">Zenodo-FAQ
        over organisatie-repository's</a> beschrijft die voorwaarde.</p>
 
-    <p>Vanaf nu is er geen verdere configuratie nodig: Zenodo luistert naar nieuwe
-       releases van deze repository. De
+    <p>Vanaf nu is er geen verdere configuratie nodig: Zenodo pikt nieuwe releases van
+       deze repository automatisch op. De
        <a href="https://help.zenodo.org/docs/github/enable-repository/">Zenodo-documentatie
        over het aanzetten van een repository</a> loopt dezelfde stappen langs.</p>
 
@@ -279,8 +282,8 @@
       <li>Vul een <strong>titel</strong> in, bijvoorbeeld
           <code>v1.0.0 — eerste publieke release</code>. Laat je dit leeg, dan
           gebruikt GitHub de tagnaam.</li>
-      <li>De <strong>beschrijving</strong> is optioneel; noteer er bijvoorbeeld in wat
-          er in deze versie zit.</li>
+      <li>De <strong>beschrijving</strong> is optioneel. Je kunt erin zetten wat er in
+          deze versie zit.</li>
       <li>Klik op <strong>Publish release</strong>. Gebruik je <strong>Save
           draft</strong>, dan blijft de release concept, gaat er geen seintje naar
           Zenodo en komt er dus geen DOI.</li>
@@ -289,12 +292,12 @@
           record.</li>
       <li>Op de recordpagina staat de <strong>DOI van deze versie</strong> bij
           <strong>Details</strong>. De DOI voor álle versies, de <strong>Concept
-          DOI</strong>, staat onderaan de pagina bij <strong>Versions</strong>, achter de
-          vraag <strong>Cite all versions?</strong>. Noteer ze allebei.</li>
+          DOI</strong>, staat onderaan de pagina bij <strong>Versions</strong>, bij de
+          regel <strong>Cite all versions?</strong>. Noteer ze allebei.</li>
       <li>Optioneel: open de record en vul aan wat je wilt (ORCID bij de makers,
           keywords, een Zenodo-community). Dat mag zonder nieuwe versie.</li>
       <li>Bij een volgende update: werk de code bij, maak een nieuwe release
-          (bijvoorbeeld <code>v1.1.0</code>), en Zenodo maakt automatisch een nieuwe
+          (bijvoorbeeld <code>v1.1.0</code>) en Zenodo maakt automatisch een nieuwe
           versie met een nieuwe versie-DOI. De Concept DOI blijft gelijk en wijst naar
           de nieuwste versie.</li>
     </ol>
@@ -302,9 +305,9 @@
     <p>Versie-DOI of Concept DOI: in een paper citeer je de DOI van de specifieke
        versie, zodat de lezer precies weet welke code is gebruikt. De Concept DOI
        gebruik je op de softwarepagina en in de badge, want die blijft naar de nieuwste
-       versie wijzen. Zenodo neemt het archief daarnaast ook op in
-       <a href="https://www.softwareheritage.org/">Software Heritage</a>, een archief
-       dat de broncode zelf bewaart. De
+       versie wijzen. Zenodo neemt het archief daarnaast op in
+       <a href="https://www.softwareheritage.org/">Software Heritage</a>, dat de broncode
+       zelf bewaart. De
        <a href="https://help.zenodo.org/docs/github/archive-software/">Zenodo-documentatie
        over het archiveren van een release</a> laat zien waar je die status terugziet.</p>
 
@@ -312,7 +315,7 @@
 
     <p>In de Research Software Directory staat je software in context: gekoppeld aan
        jou als maker, aan de instelling en aan de publicaties die erbij horen. Je vult de
-       pagina in vijf tabbladen; welke velden waar staan, zie je onderaan deze
+       pagina in vijf tabbladen. Welke velden waar staan, zie je onderaan deze
        sectie.</p>
 
     <ol>
@@ -322,29 +325,29 @@
       <li>Klik op de <code>+</code> naast je avatar en kies <strong>New
           Software</strong>.</li>
       <li>Vul een <strong>Name</strong> in (verplicht) en een <strong>Short
-          description</strong> in het Engels (aanbevolen) en klik op
-          <strong>Save</strong>. Onder de naam zie je de URL van je pagina; het laatste
+          description</strong> in het Engels (aanbevolen). Klik daarna op
+          <strong>Save</strong>. Onder de naam zie je de URL van je pagina. Het laatste
           stuk daarvan (de <em>slug</em>) mag je hier zelf kiezen: kleine letters, cijfers
           en streepjes. Later aanpassen kan alleen via de beheerders. De pagina bestaat
           nu, maar is nog niet openbaar.</li>
       <li>Tab <strong>Description</strong>: naam, korte omschrijving, de uitgebreide
           beschrijving (markdown) en het logo.</li>
       <li>Tab <strong>Links &amp; metadata</strong>: plak bij <strong>Software DOI</strong>
-          de Concept DOI van Zenodo en klik op <strong>Validate</strong>; de Directory
+          de Concept DOI van Zenodo en klik op <strong>Validate</strong>. De Directory
           accepteert alleen een Concept DOI en vervangt een versie-DOI automatisch door de
-          juiste. Daarna haal je met de knoppen <strong>Import keywords</strong> en
+          Concept DOI. Daarna haal je met de knoppen <strong>Import keywords</strong> en
           <strong>Import licenses</strong> de metadata uit de DOI op.</li>
       <li>Tab <strong>Source code</strong>: klik op de ADD-knop, vul bij
           <strong>Repository URL</strong> de URL van je repository in, zet
-          <strong>Platform</strong> op GitHub en bevestig. Dit is de entry die de
-          activiteitsgrafiek en de programmeertalen op de pagina bepaalt.</li>
+          <strong>Platform</strong> op GitHub en bevestig. Deze URL bepaalt de
+          activiteitsgrafiek en de programmeertalen op de pagina.</li>
       <li>Tab <strong>Contributors</strong>: voeg jezelf toe met <strong>Find or add
           contributor</strong> (zoek op je naam of ORCID), met je rol en affiliatie. Dit
           is de stap die de software aan jouw profiel koppelt; zonder contributors is de
           software van niemand. De knop <strong>Import contributors</strong> haalt ze uit
           de DOI-metadata.</li>
       <li>Tab <strong>Organisations</strong>: zoek bij <strong>Find or add
-          organisation</strong> op <code>HAS green academy</code>; die organisatie staat
+          organisation</strong> op <code>HAS green academy</code>. Die organisatie staat
           al in de Directory.</li>
       <li>Tab <strong>Description</strong>, onderdeel <strong>Status</strong>: zet
           <strong>Published</strong> aan. Wil je eerst kijken, open dan de pagina via de
@@ -355,32 +358,33 @@
 
     <details>
       <summary>Optioneel: wat je later nog kunt invullen (je hoeft dit niet te doen om te publiceren)</summary>
-      <p>Op <strong>Description</strong> de uitgebreide beschrijving en het logo
-         (<abbr title="Scalable Vector Graphics">SVG</abbr>, max 2 MB); op
-         <strong>Links &amp; metadata</strong> de Get Started URL, Keywords, Licenses en
-         Badges; op <strong>Software Heritage</strong> de
-         <abbr title="Software Heritage identifier">SWHID</abbr> van het archief; op
-         <strong>Mentions</strong> de publicaties die je software noemen (citaties oogst
-         het platform via <a href="https://openalex.org/">OpenAlex</a>); en verder
-         Testimonials, Package managers (PyPI, conda, Docker Hub enzovoort), Communities,
-         Related software, Related projects en Maintainers.
-         <strong>Categories</strong> ken je niet zelf toe: je kiest uit de categorieën die
-         de beheerders daarvoor hebben vrijgegeven, en die zijn er voor HAS-software nog
-         niet, dus laat het veld leeg.</p>
+      <p>Op <strong>Description</strong> staan de uitgebreide beschrijving en het logo
+         (<abbr title="Scalable Vector Graphics">SVG</abbr>, max 2 MB). Op
+         <strong>Links &amp; metadata</strong> staan de Get Started URL, Keywords, Licenses
+         en Badges. Op <strong>Software Heritage</strong> vul je de
+         <abbr title="Software Heritage identifier">SWHID</abbr> van het archief in. Op
+         <strong>Mentions</strong> zet je de publicaties die je software noemen; citaties
+         oogst het platform via <a href="https://openalex.org/">OpenAlex</a>. Verder zijn
+         er Testimonials, Package managers (PyPI, conda, Docker Hub enzovoort),
+         Communities, Related software, Related projects en Maintainers.
+         <strong>Categories</strong> ken je niet zelf toe: je kiest uit wat de
+         beheerders hebben vrijgegeven, en voor HAS-software is dat er nog niet. Laat het
+         veld leeg.</p>
     </details>
 
     <p>Twee dingen om te weten: je kunt je pagina niet verwijderen (dat doen de
        beheerders), en om te oefenen is er een
-       <a href="https://research-software.dev">demoversie</a> die periodiek leegmaakt. De
+       <a href="https://research-software.dev">demoversie</a> die het platform periodiek
+       leegmaakt. De
        <a href="https://helmholtz.software/documentation/users/adding-software/">documentatie
        over het toevoegen van software</a> beschrijft elk veld van deze pagina.</p>
 
     <h2 id="badges">6. Optioneel: badges in de README</h2>
 
     <p>Dit is een uiterlijk detail, geen vereiste. Een badge is een plaatje met een link
-       eromheen. De DOI-badge maakt Zenodo voor je; een badge voor de Directory maak je
-       zelf, want de Directory levert er geen kant-en-klare. Zet deze twee regels bovenaan
-       je <code>README.md</code>:</p>
+       eromheen. De DOI-badge maakt Zenodo voor je. Een badge voor de Directory maak je
+       zelf, want de Directory levert er geen kant-en-klare badge. Zet deze twee regels
+       bovenaan je <code>README.md</code>:</p>
 
 <pre><code>[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.JOUW_CONCEPT_DOI.svg)](https://doi.org/10.5281/zenodo.JOUW_CONCEPT_DOI)
 [![RSD](https://img.shields.io/badge/rsd-JOUW_SLUG-00a3e3.svg)](https://research-software-directory.org/software/JOUW_SLUG)</code></pre>
@@ -389,8 +393,8 @@
        bijvoorbeeld <code>23235412</code>. Gebruik de Concept DOI en niet de versie-DOI:
        alleen die blijft naar de nieuwste release wijzen. <code>JOUW_SLUG</code> is het
        laatste stuk van de URL van je Directory-pagina, bijvoorbeeld
-       <code>ndvitotaskmap</code>. <code>00a3e3</code> is alleen de kleur van het plaatje;
-       elke hexkleur mag. Dezelfde badge zet je ook op je Directory-pagina:
+       <code>ndvitotaskmap</code>. <code>00a3e3</code> is de kleur van het plaatje, je mag
+       elke hexkleur nemen. Dezelfde badge zet je ook op je Directory-pagina:
        <strong>Links &amp; metadata</strong> → <strong>Badges</strong> → <strong>Add
        badge</strong>, met de <strong>Badge image URL</strong>, een
        <strong>Alt text</strong> en de <strong>Badge target link</strong>.</p>
@@ -414,11 +418,11 @@
           Je hebt admin-rechten op die repository nodig en de Zenodo-app moet toegang
           hebben tot je organisatie (sectie 3).</li>
       <li><strong>De maker op de Zenodo-pagina is mijn GitHub-login, niet mijn
-          naam.</strong> Zenodo heeft je <code>CITATION.cff</code> dan niet gebruikt:
-          het bestand stond er niet, stond niet in de root of was ongeldig. Bewerk de
-          metadata van de record, dat mag zonder nieuwe versie.</li>
+          naam.</strong> Zenodo heeft je <code>CITATION.cff</code> dan niet gebruikt: het
+          bestand ontbrak, stond niet in de root of was ongeldig. Bewerk de metadata van
+          de record, dat mag zonder nieuwe versie.</li>
       <li><strong>Ik kan 'Cite all versions' niet vinden.</strong> Die regel staat
-          onderaan de recordpagina, in het blok <strong>Versions</strong>; daar staat de
+          onderaan de recordpagina, in het blok <strong>Versions</strong>. Daar staat de
           Concept DOI.</li>
       <li><strong>De Directory accepteert mijn DOI niet.</strong> Vul de Concept DOI
           in, niet de versie-DOI; de Validate-knop vervangt hem anders automatisch.
@@ -427,8 +431,8 @@
           aan (sectie 5, stap 9) en zet je <strong>Public Profile</strong> aan in je
           persoonlijke instellingen.</li>
       <li><strong>Ik zie mijn bijdragen niet terug.</strong> Je account in de Directory
-          is een beheeraccount; je bijdragen verschijnen op je publieke profiel zodra
-          je overal je ORCID invult en het publieke profiel aanzet.</li>
+          is een beheeraccount. Je bijdragen verschijnen op je publieke profiel zodra je
+          overal je ORCID invult en je publieke profiel aanzet.</li>
       <li><strong>Ik heb een typefout gemaakt in de naam.</strong> Een pagina in de
           Directory kun je niet verwijderen. Pas de velden aan, of neem contact op met
           de beheerders.</li>
@@ -463,7 +467,7 @@
           webadres verandert.
           <a href="https://datacite.org/">DataCite</a> registreert hem.</dd>
       <dt>Concept DOI</dt>
-      <dd>de verwijzing naar alle versies samen; hij wijst naar de nieuwste release.
+      <dd>de verwijzing naar alle versies samen. Hij wijst naar de nieuwste release.
           Gebruik deze op de softwarepagina en in de badge.</dd>
       <dt>Versie-DOI</dt>
       <dd>de verwijzing naar één release. Gebruik deze als je in een paper naar de
@@ -478,7 +482,7 @@
       <dd>het laatste stuk van de URL van je Directory-pagina, bijvoorbeeld
           <code>ndvitotaskmap</code>.</dd>
       <dt>SWHID</dt>
-      <dd>de identificatiecode die Software Heritage aan je archief geeft; je vult hem in
+      <dd>de identificatiecode die Software Heritage aan je archief geeft. Je vult hem in
           op het tabblad Software Heritage van je Directory-pagina. De uitleg staat in de
           <a href="https://docs.softwareheritage.org/">Software Heritage-documentatie</a>.</dd>
       <dt>SPDX</dt>
@@ -492,9 +496,9 @@
 
     <h2 id="bronnen">10. Bronnen</h2>
 
-    <p>Het zijn de bronnen van deze handleiding: de documentatie van de
-       aanbieders zelf, plus het artikel achter de FAIR-principes. Loop je ergens vast, dan is dit
-       de plek om verder te lezen.</p>
+    <p>Dit zijn de bronnen van deze handleiding: de documentatie van de aanbieders zelf en
+       het artikel achter de FAIR-principes. Loop je ergens vast, dan is dit de plek om
+       verder te lezen.</p>
 
     <ul class="references">
       <li>Barker, M., Chue Hong, N. P., Katz, D. S., Lamprecht, A.-L., Martinez-Ortiz, C.,
